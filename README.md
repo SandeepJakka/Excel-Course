@@ -1,10 +1,10 @@
 # Little Excel School
 
-A free, self-paced Excel course for complete beginners, with a guided path from spreadsheet basics to advanced analysis concepts.
+A free, self-paced Excel course for complete beginners, with a guided path from workbook basics and formulas to data tools, analysis, automation, and reporting.
 
 ## What’s inside
 
-- 25 short lessons across six stages, from workbook basics to a small reporting workflow
+- 46 short lessons across six stages, from workbook basics to a small reporting workflow
 - Step-by-step spreadsheet diagrams with highlighted cells and formula examples
 - Quick checks at the end of each lesson, with explanations when an answer is incorrect
 - Sequential lesson unlocking and progress saved locally in the learner’s browser
@@ -39,7 +39,7 @@ npm run build
 - `index.html` — course page structure
 - `style.css` — layout, responsive styles, and animations
 - `app.js` — lesson navigation, spreadsheet rendering, answer checks, and local progress
-- `curriculum.js` — lesson content and examples
+- `curriculum.js` and `extra-lessons.js` — lesson content and examples
 
 ## Progress and privacy
 
@@ -47,4 +47,4 @@ Progress is stored in the browser’s `localStorage` on the current device. Ther
 
 ## Editing the course
 
-Lesson content lives in `app.js` and `curriculum.js`. Each lesson includes steps, spreadsheet data, and a quick check. Keep cell references consistent with the column labels and row numbers shown in each example. The app validates saved progress before using it and builds lesson content as text rather than interpreting it as HTML.
+Lesson behavior lives in `app.js`; lesson content lives in `curriculum.js` and `extra-lessons.js`. Each lesson includes steps, spreadsheet data, and a quick check. Keep cell references consistent with the column labels and row numbers shown in each example. The app validates saved progress before using it and builds lesson content as text rather than interpreting it as HTML.
